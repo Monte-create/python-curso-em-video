@@ -1,4 +1,5 @@
 from random import shuffle
+
 a1 = input('Qual o primeiro aluno: ')
 a2 = input('Qual o segundo aluno: ')
 a3 = input('Qual o terceiro aluno: ')
