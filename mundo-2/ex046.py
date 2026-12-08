@@ -1,0 +1,8 @@
+# Importação
+from time import sleep
+
+# Repetição(Contagem)
+for c in range(10, -1 , -1):
+    sleep(1)
+    print(c)
+print('BUM! BUM! POOOW!')
